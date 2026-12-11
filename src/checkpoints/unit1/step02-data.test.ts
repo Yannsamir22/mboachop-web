@@ -1,6 +1,6 @@
 // @vitest-environment node
-import { formatFcfa } from "../lib/money.ts";
-import { readMenu } from "./helpers.ts";
+import { formatFcfa } from "../../lib/money.ts";
+import { readMenu } from "../helpers.ts";
 
 const menu = readMenu();
 

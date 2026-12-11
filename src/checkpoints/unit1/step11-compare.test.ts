@@ -1,6 +1,6 @@
-import { renderMenu } from "../menu/render-dom.ts";
-import { renderMenuPage } from "../menu/render-html.ts";
-import { readMenu, readProjectFile } from "./helpers.ts";
+import { renderMenu } from "../../menu/render-dom.ts";
+import { renderMenuPage } from "../../menu/render-html.ts";
+import { readMenu, readProjectFile } from "../helpers.ts";
 
 // What the browser receives in the FIRST response, before any script runs.
 const firstResponse = {

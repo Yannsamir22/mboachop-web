@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { readProjectFile } from "./helpers.ts";
+import { readProjectFile } from "../helpers.ts";
 
 const ignored = readProjectFile(".gitignore").split("\n");
 

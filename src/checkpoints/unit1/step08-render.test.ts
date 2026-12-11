@@ -1,7 +1,7 @@
 import { screen, within } from "@testing-library/dom";
 import userEvent from "@testing-library/user-event";
-import { renderMenu } from "../menu/render-dom.ts";
-import { plain, readMenu } from "./helpers.ts";
+import { renderMenu } from "../../menu/render-dom.ts";
+import { plain, readMenu } from "../helpers.ts";
 
 const names = () =>
   within(screen.getByRole("list", { name: "Menu" }))

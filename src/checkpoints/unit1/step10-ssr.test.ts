@@ -1,6 +1,6 @@
 import { screen } from "@testing-library/dom";
-import { escapeHtml, renderMenuPage } from "../menu/render-html.ts";
-import { readMenu, readProjectFile, showPage } from "./helpers.ts";
+import { escapeHtml, renderMenuPage } from "../../menu/render-html.ts";
+import { readMenu, readProjectFile, showPage } from "../helpers.ts";
 
 test("the server renders, byte for byte, the page of Step 3", () => {
   expect(renderMenuPage(readMenu())).toBe(readProjectFile("public/menu.html"));
