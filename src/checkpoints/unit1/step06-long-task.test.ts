@@ -1,4 +1,4 @@
-import { busy, clickDelay, inChunks } from "../lab/long-task.ts";
+import { busy, clickDelay, inChunks } from "../../lab/long-task.ts";
 
 test("one 300 ms task makes the click wait at least 300 ms", async () => {
   const waited = await clickDelay(() => busy(300));

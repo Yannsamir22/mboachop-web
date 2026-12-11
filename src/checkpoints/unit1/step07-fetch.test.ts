@@ -1,8 +1,8 @@
 // @vitest-environment node
 import type { ViteDevServer } from "vite";
-import { loadMenu } from "../lib/load-menu.ts";
-import { MENU_URL } from "../lib/menu.ts";
-import { startDevServer } from "./dev-server.ts";
+import { loadMenu } from "../../lib/load-menu.ts";
+import { MENU_URL } from "../../lib/menu.ts";
+import { startDevServer } from "../dev-server.ts";
 
 let origin = "";
 let server: ViteDevServer;
