@@ -2,7 +2,7 @@
 import { readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { VendorMenu } from "../../lib/menu.ts";
+import type { VendorMenu } from "../lib/menu.ts";
 
 const root = resolve(fileURLToPath(import.meta.url), "../../..");
 
