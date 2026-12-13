@@ -1,6 +1,6 @@
-# MboaChop Web — Unit 1 project
+# MboaChop Web — Unit 1 - 3 project
 
-The project students build in RIA 305 Unit 1 (*The Web Platform and RIA
+The project students build in RIA 305 Unit 1 - 3 (*The Web Platform and RIA
 Architecture*): one vendor menu (Chez Maman Suzanne, from the course seed)
 delivered three ways — a hand-written HTML page (MPA), a client-rendered page
 (SPA) and a server-rendered string (SSR) — plus event-loop and
@@ -12,6 +12,7 @@ npm run dev        # http://localhost:5173/ (SPA) and /menu.html (MPA)
 npm test           # every checkpoint; npm test -- step07 runs one step
 npm run ssr        # print the server-rendered page
 npm run build      # type-check, then production build in dist/
+npm run seed       # to run the check-seed file
 ```
 
 | Folder | What it holds |
